@@ -1,0 +1,7 @@
+{
+  "command.survivalfly.enabled": "Полёт в выживании: §aВКЛЮЧЁН§r (нажмите пробел дважды)",
+  "command.survivalfly.disabled": "Полёт в выживании: §cВЫКЛЮЧЕН§r",
+  "command.survivalfly.break_enabled": "Разрушение блоков в полёте: §aВКЛЮЧЕНО§r",
+  "command.survivalfly.break_disabled": "Разрушение блоков в полёте: §cВЫКЛЮЧЕНО§r",
+  "command.survivalfly.creative_notice": "В творческом режиме и режиме наблюдателя полёт всегда доступен."
+}

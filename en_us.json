@@ -1,0 +1,7 @@
+{
+  "command.survivalfly.enabled": "Survival flight: §aENABLED§r (double-tap Space to fly)",
+  "command.survivalfly.disabled": "Survival flight: §cDISABLED§r",
+  "command.survivalfly.break_enabled": "Block breaking while flying: §aENABLED§r",
+  "command.survivalfly.break_disabled": "Block breaking while flying: §cDISABLED§r",
+  "command.survivalfly.creative_notice": "Flight is always enabled in Creative and Spectator modes."
+}

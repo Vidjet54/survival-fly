@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "survivalfly",
+  "version": "${version}",
+  "name": "Survival Fly",
+  "description": "Allows players to fly in Survival mode with custom flight animations, particle trails, and block breaking while flying. Targets Minecraft 1.21.1.",
+  "authors": [
+    "Custom Mod"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.survivalfly.SurvivalFlyMod"
+    ]
+  },
+  "mixins": [
+    "survivalfly.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
